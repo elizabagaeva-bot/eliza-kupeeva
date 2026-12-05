@@ -61,14 +61,8 @@ p { margin: 0 0 1rem; }
 .section-intro > p { max-width: 420px; margin-bottom: .3rem; color: var(--muted); }
 .service-grid { display: grid; grid-template-columns: repeat(3, minmax(0,1fr)); gap: 20px; align-items: start; }
 .service { min-width: 0; border: 1px solid #d8ceb6; background: var(--light); display: flex; flex-direction: column; height: 100%; }
-.service-art { height: 168px; overflow: hidden; background: #dfcdb1; }
+.service-art { aspect-ratio: 16 / 9; flex: none; overflow: hidden; background: #dfcdb1; }
 .service-art img { width: 100%; height: 100%; object-fit: cover; }
-.service-art.natal img { object-position: center 76%; }
-.service-art.year img { object-position: center 66%; }
-.service-art.child img { object-position: center 57%; }
-.service-art.sun img { object-position: center 50%; }
-.service-art.venus img { object-position: center 65%; }
-.service-art.mother img { object-position: center 43%; }
 .service-body { padding: clamp(16px, 2vw, 28px); display: flex; flex-direction: column; flex: 1; }
 .service-body .eyebrow { margin-bottom: .65rem; letter-spacing: .08em; }
 .service-body > p:not(.eyebrow):not(.price) { color: var(--muted); flex: 1; }
@@ -82,10 +76,14 @@ summary { padding: .65rem 0; cursor: pointer; color: var(--olive); font-size: .9
 .about-text h2 { margin-bottom: 1.4rem; }
 .about-text p:not(.eyebrow) { max-width: 535px; }
 .approach-title { margin-block: 1.45rem .6rem; }
-.review-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 25px; }
-.review-grid figure { align-content: space-between; display: grid; gap: 1.2rem; padding: 1.3rem 0 .1rem; border-top: 1px solid var(--line); }
+.review-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); align-items: start; gap: 25px; }
+.review-grid figure { display: grid; gap: 1.2rem; padding: 1.3rem 0 .1rem; border-top: 1px solid var(--line); }
 blockquote { color: var(--olive); font: 1.26rem/1.5 var(--serif); }
 figcaption { font-size: .87rem; color: var(--copper); }
+.review-source { margin-top: .35rem; }
+.review-source summary { width: fit-content; }
+.review-source a { display: block; width: fit-content; max-width: 100%; }
+.review-source img { width: auto; height: auto; border: 1px solid var(--line); }
 .media { background: #e7dfcd; }
 .media-grid { display: grid; grid-template-columns: 1fr 1fr; gap: clamp(20px, 5vw, 60px); align-items: start; }
 .video { padding: 1rem; text-align: center; background: #d9cfb7; }
@@ -146,7 +144,6 @@ figcaption { font-size: .87rem; color: var(--copper); }
   .fact-grid span { font-size: .79rem; line-height: 1.4; }
   .fact-grid strong { white-space: normal; font-size: 1.25rem; }
   .service-grid { grid-template-columns: 1fr; }
-  .service-art { height: 142px; }
   .about img { height: 350px; }
   .review-grid { gap: 1.3rem; }
   .footer-inner { flex-wrap: wrap; justify-content: flex-start; gap: .65rem 1.5rem; padding-block: 1rem; }
